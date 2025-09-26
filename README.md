@@ -69,7 +69,7 @@ shopEasy-marketing-analysis/
 # Exploratory Data Analysis (EDA)
 
 ![engagement_data Table](images/engagement_data.PNG)
-- **engagement_data Table:**
+**engagement_data Table:**
 - ViewsClicksCombine column need to be seperated
 - ContentType column Socialmedia need to be replaced with Social media
 - ContentType column newsletter is not required
@@ -90,7 +90,7 @@ from engagement_data
 select * from dups
 where row_num >1
 ```
-- this table has no null values
+- engagement_data table has no duplicated values
 ```
 -- check for nulls 
 select * from engagement_data 
